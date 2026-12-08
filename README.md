@@ -45,4 +45,4 @@ Key Insights
 
 Conclusion
 
-This project demonstrates an end-to-end data analytics workflow using Excel, SQL, Python, and Power BI to transform raw data into meaningful business insights. Ethu Athuku
+This project demonstrates an end-to-end data analytics workflow using Excel, SQL, Python, and Power BI to transform raw data into meaningful business insights. 
